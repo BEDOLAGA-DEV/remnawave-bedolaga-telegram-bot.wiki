@@ -1,1 +1,1 @@
-Welcome to the remnawave-bedolaga-telegram-bot wiki!
+Чтож пришла пора накидать уже вики по боту, а то уже начинаю чуть уставать от вопросов)(
